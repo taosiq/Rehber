@@ -210,15 +210,4 @@ npm run dev                          # http://localhost:3000/dashboard  (Overvie
 Tests (one-time setup: `docker exec rehber-db-1 createdb -U rehber rehber_test`):
 `cd backend && .venv\Scripts\python -m pytest`
 
-## Roadmap
 
-- [x] 1. Foundation: backend skeleton, DB models, Docker, animated landing page
-- [x] 2. Document ingestion: PDF/URL/text upload, chunking, local embeddings into pgvector, search, Knowledge dashboard
-- [x] 3. RAG chat: streaming answers (SSE), citations, language detection, conversation memory, Chat Playground
-- [x] 4. LangGraph agent with tools: availability, two-step booking, order lookup, human hand-off, Agent Tools dashboard
-- [x] 5. Security: accounts (Argon2id), HttpOnly sessions + CSRF, per-business roles, rate limits, widget/server API keys, signed widget conversations
-- [x] 6. Embeddable chat widget + 8 languages (TR, EN, DE, RU, FR, AR, FA, UR; incl. RTL), live preview, sample site
-- [x] 7. Evaluation set (17 cases, 8 languages), Langfuse tracing with PII masking, cost/speed/reliability analytics per business
-- [x] 8. Full dashboard: overview, team inbox with live human take-over in the widget, team & invitations, business/account settings, mobile navigation
-- [x] 9. CI (GitHub Actions), production Docker stack published with Tailscale Funnel, emails (password reset, invites, hand-off alerts)
-- [x] 10. WhatsApp channel (Meta Cloud API): signed webhook, idempotent and ordered handling, read receipts and typing, team replies with the 24-hour window, delivery ticks, encrypted tokens
